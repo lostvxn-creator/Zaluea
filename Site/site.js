@@ -22,7 +22,11 @@ function updates() {
     }
 }
 
-if(localStorage.getItem("title").text != "") {
+const savedTitle = localStorage.getItem("title");
+
+if (savedTitle !== null && savedTitle !== "") {
+    document.title = savedTitle;
+}
     document.title = localStorage.getItem("title");
 }
 
